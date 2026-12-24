@@ -145,4 +145,4 @@
 #### Алгоритм решения
 Объявлены два функциональных интерфейса - `CollectionCreator<P>` с методом `P create()` для создания коллекции и `CollectionAdd<P, T>` с методом `void add(P collection, T item)` для добавления элементов в неё.   
 Создан обобщенный метод `Task7CollectionCreate(List<T> list, CollectionCreator<P> creator, CollectionAdd<P, T> adder)`, который создает коллекцию через `creator.create()` и заполняет её элементами списка с помощью `adder.add(result, obj)`.  
-Выполнено создание на требуемых примерах из задания.   
+Выполнено создание коллекций на требуемых примерах из задания.   
